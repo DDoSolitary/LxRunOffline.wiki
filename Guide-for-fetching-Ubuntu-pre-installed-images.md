@@ -6,7 +6,7 @@ There are two places where you can get a Ubuntu pre-installed disk image for ins
 
   - [Ubuntu 14.04](https://wsldownload.azureedge.net/trusty-server-cloudimg-amd64-root.tar.gz)
 
-  - [Ubuntu 16.04](https://wsldownload.azureedge.net/16.4.1-server-cloudimg-amd64-root.tar.gz)
+  - [Ubuntu 16.04](https://wsldownload.azureedge.net/16.04.2-server-cloudimg-amd64-root.tar.gz)
 
 - Ubuntu
 
