@@ -25,7 +25,7 @@ There are two places where you can get a Ubuntu pre-installed disk image for ins
 
     - Download the SquashFS file of the version you need, they are named `ubuntu-{version}-server-cloudimg-amd64.squashfs `.
 
-    - Run the following commands in the directory where the SquashFS file is saved. Then there will be a file named `ubuntu.tar.gz` created, which is exactly what we need.
+    - Run the following commands in the directory where the SquashFS file is saved. Then there will be a file named `ubuntu.tar.gz` created, which is exactly what we need. (Make sure you run them as root to avoid problems)
 
       ````bash
       mkdir tmp
