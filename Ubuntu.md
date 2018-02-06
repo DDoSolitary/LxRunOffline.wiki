@@ -4,8 +4,8 @@ There are two places where you can get a Ubuntu pre-installed disk image for ins
 
   Microsoft provides Ubuntu pre-installed disk images for BashOnWindows. You can choose one of them to download.
 
-  - **Ubuntu 14.04**: http://go.microsoft.com/fwlink/?LinkID=730581 redirects to https://wsldownload.azureedge.net/14.04.5.3-server-cloudimg-amd64-root.tar.gz
-  - **Ubuntu 16.04**: https://go.microsoft.com/fwlink/?LinkID=827586 redirects to https://wsldownload.azureedge.net/16.04.2-server-cloudimg-amd64-root.tar.gz
+  - **Ubuntu 14.04**: http://go.microsoft.com/fwlink/?LinkID=730581, which redirects to https://wsldownload.azureedge.net/14.04.5.3-server-cloudimg-amd64-root.tar.gz
+  - **Ubuntu 16.04**: https://go.microsoft.com/fwlink/?LinkID=827586, which redirects to https://wsldownload.azureedge.net/16.04.2-server-cloudimg-amd64-root.tar.gz
 
 - Ubuntu
 
