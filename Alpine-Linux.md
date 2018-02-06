@@ -1,12 +1,7 @@
-The `.tar.gz` files are available in the `MINI ROOT FILESYSTEM` section of [this page](https://alpinelinux.org/downloads/). You have to download the `x86_64` version as it is the only architecture supported by WSL. Run the following commands to convert the downloaded file.
+The `.tar.gz` files are available in the `MINI ROOT FILESYSTEM` section of [this page](https://alpinelinux.org/downloads/). You have to download the `x86_64` version as it is the only architecture supported by WSL. Run the following command to install.
 
 ```
-mkdir tmp
-cd tmp
-tar xzf alpine-minirootfs-{version}-x86_64.tar.gz
-tar czf ../alpine.tar.gz *
-cd ..
-rm -r tmp
+LxRunOffline install -n {name} -f path\to\alpine-minirootfs-{version}-x86_64.tar.gz -r . -d path\to\installation\directory
 ```
 
 You may encounter some problems when trying to launch Alpine Linux.
