@@ -1,19 +1,12 @@
-To get compressed RootFS tarball of openSUSE distribution, there are generally three ways. But all of the openSUSE versions may not work well with WSL.
+To get compressed RootFS tarballs of openSUSE distribution, there are generally three ways. But all of the openSUSE versions may not work well with WSL.
 
 * Microsoft: 
 
-In this [Windows Server Installation Guide](https://msdn.microsoft.com/en-us/commandline/wsl/install-on-server) of WSL blogs, Microsoft mention direct links of those tarballs. For openSUSE, go to https://aka.ms/wsl-openSUSE-42 which redirects to the direct link https://wslstorestorage.blob.core.windows.net/wslblob/openSUSE-42_v1.appx and download that .appx file. Open that Appx file with [7ZIP](http://www.7-zip.org/) and extract _install.tar.gz_ file to install with LxRunOffline.
+In this [Windows Server Installation Guide](https://msdn.microsoft.com/en-us/commandline/wsl/install-on-server) of WSL blogs, Microsoft mentions direct links of those tarballs. For openSUSE, go to https://aka.ms/wsl-openSUSE-42 which redirects to the direct link https://wslstorestorage.blob.core.windows.net/wslblob/openSUSE-42_v1.appx and download that .appx file. Open that Appx file with [7ZIP](http://www.7-zip.org/) and extract _install.tar.gz_ file to install with LxRunOffline.
 
 * Docker Base:
 
-From this [openSUSE dockerfile](https://github.com/docker-library/official-images/blob/master/library/opensuse/) one can get the GitHub repository link https://github.com/openSUSE/docker-containers-build.git and then go to that link. Change the repo branch to like `openSUSE-{version}`, go to docker folder, download the file named as `openSUSE-{version}.tar.xz`. Convert the tar.xz file to .tar.gz using the commands below:
-
-```
-tar -xf openSUSE-{version}.tar.xz
-mv openSUSE-{version}.tar.xz ../
-tar -czf ../openSUSE.tar.gz *
-rm -rf *
-```
+From this [openSUSE dockerfile](https://github.com/docker-library/official-images/blob/master/library/opensuse/) one can get the GitHub repository link https://github.com/openSUSE/docker-containers-build.git and then go to that link. Change the repo branch to like `openSUSE-{version}`, go to docker folder, download the file named as `openSUSE-{version}.tar.xz`. Then install with `LxRunOffline install -n {name} -f path\to\openSUSE-{version}.tar.xz -r . -d path\to\installation\directory`.
 
 * OpenStack rootfs:
 
@@ -27,4 +20,3 @@ mv openSUSE-{version}-OpenStack-rootfs.x86_64 ../
 tar -czf ../openSUSE.tar.gz *
 rm -rf * 
 ```
-<!--END-->
