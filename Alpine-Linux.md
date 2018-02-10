@@ -32,4 +32,4 @@ cd ..
 rm -r tmp
 ```
 
-Now a file named `alpine-new.tar.gz` has been created, which is ready to be installed by LxRunOffline.
+Now a file named `alpine-new.tar.gz` which is ready to be installed by LxRunOffline has been created.
