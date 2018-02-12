@@ -1,6 +1,6 @@
 You can download tar files required for installation from
 ```
-https://lxrunoffline.apphb.com/{distro}/{version}
+https://lxrunoffline.apphb.com/download/{distro}/{version}
 ```
 , where `{distro}` is the name of the distro you want and `{version}` is the optional version number. Note that though you're accessing the domain `lxrunoffline.apphb.com`, this project doesn't provide tar files to download and you'll be redirected to download files maintained by others.
 
