@@ -12,6 +12,6 @@ You can create shortcuts to installations to open them more easily.
 
 [[http://image.ibb.co/gYBiNc/shortcut_3.png]]
 
-4. Now the shortcut is ready on your desktop.
+4. Now the shortcut is ready on your desktop, and you can set the icon in the Windows file Properties.
 
 [[http://image.ibb.co/j0LtNc/shortcut_4.png]]
