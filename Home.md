@@ -22,4 +22,4 @@ Here is a list of supported distros and related information.
 
 <span name="f2">2</span>: Arch Linux uses rolling releases, so you don't need to and can't specify a version number.
 
-<span name="f3">3</span>: The downloaded file requires [[addtional steps|Alpine Linux]] to be used.
+<span name="f3">3</span>: You need to use Windows 10 October 2018 Update (v1809) or later to install Alpine Linux.
