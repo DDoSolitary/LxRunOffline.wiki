@@ -30,4 +30,5 @@ For layman user who knows very little about all other good Unix distributions, o
 * Run the following command once `LxRunOffline` is registered to the OS:
 
     `LxRunOffline i -n UF -d c:\WSL\UFull -f <c:\whereabouts_of_the_downloaded_image> -s`
+
 Upon filling up the precise absolute path to the `16.04.2-server-cloudimg-amd64-root.tar.gz` file, the command shall create a distribution named as `UF`, in directory `c:\WSL\UFull`.
