@@ -23,3 +23,11 @@ Here is a list of supported distros and related information.
 <span name="f2">2</span>: Arch Linux uses rolling releases, so you don't need to and can't specify a version number.
 
 <span name="f3">3</span>: You need to use Windows 10 October 2018 Update (v1809) or later to install Alpine Linux.
+
+## Quick start
+For layman user who knows very little about all other good Unix distributions, one shall start the LxRunOffline with the following image from Microsoft. According to the description, it should be identical to what one can *normally* download from the Microsoft Store.
+* Download the `*.tar.gz` image from: https://lxrunoffline.apphb.com/download/UbuntuFromMS/16
+* Run the following command once `LxRunOffline` is registered to the OS:
+
+    `LxRunOffline i -n UF -d c:\WSL\UFull -f <c:\whereabouts_of_the_downloaded_image> -s`
+Upon filling up the precise absolute path to the `16.04.2-server-cloudimg-amd64-root.tar.gz` file, the command shall create a distribution named as `UF`, in directory `c:\WSL\UFull`.
