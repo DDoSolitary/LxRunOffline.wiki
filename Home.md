@@ -24,7 +24,7 @@ Here is a list of supported distros and related information.
 
 <span name="f3">3</span>: You need to use Windows 10 October 2018 Update (v1809) or later to install Alpine Linux.
 
-<span name="f4">4</span>: The openSUSE download source used by the redirection links is no longer maintained. You can find newer versions at [openSUSE's cloud image download site](https://download.opensuse.org/repositories/Cloud:/Images:/). The files there aren't named consistently, but generally those have "rootfs" and "x86_64" in their names should work.
+<span name="f4">4</span>: The openSUSE download source used by the redirection links is no longer maintained. You can find newer versions at [openSUSE's cloud image download site](https://download.opensuse.org/repositories/Cloud:/Images:/). The files there aren't named consistently, but generally those with "rootfs" and "x86_64" in their names should work.
 
 ## Quick start
 For layman user who knows very little about all other good Linux distributions, one shall start the LxRunOffline with the following image from Microsoft. According to the description, it should be identical to what one can *normally* download from the Microsoft Store.
