@@ -13,7 +13,7 @@ Here is a list of supported distros and related information.
 | ArchLinux | N/A<sup>[2](#f2)</sup> | N/A | `-r root.x86_64` | http://mirrors.kernel.org/archlinux/ |
 | Alpine<sup>[3](#f3) | "edge" or "v**x.y**" | edge | `-r .` | http://dl-cdn.alpinelinux.org/ |
 | Fedora | "rawhide" or version number | rawhide | `-r .` | [fedora-cloud/docker-brew-fedora](https://github.com/fedora-cloud/docker-brew-fedora) |
-| openSUSE | "Tumbleweed" or "Leap-**x.y**" | Tumbleweed | `-r .` | [openSUSE/docker-containers-build](https://github.com/openSUSE/docker-containers-build) |
+| openSUSE<sup>[4](#f4) | "Tumbleweed" or "Leap-**x.y**" | Tumbleweed | `-r .` | [openSUSE/docker-containers-build](https://github.com/openSUSE/docker-containers-build) |
 | Debian | Code name of the releases. e.g. "stretch" | sid | None | [debuerreotype/docker-debian-artifacts](https://github.com/debuerreotype/docker-debian-artifacts) |
 
 ---
@@ -23,6 +23,8 @@ Here is a list of supported distros and related information.
 <span name="f2">2</span>: Arch Linux uses rolling releases, so you don't need to and can't specify a version number.
 
 <span name="f3">3</span>: You need to use Windows 10 October 2018 Update (v1809) or later to install Alpine Linux.
+
+<span name="f4">4</span>: The openSUSE download source used by the redirection links is no longer maintained. You can find newer versions at [openSUSE's cloud image download site](https://download.opensuse.org/repositories/Cloud:/Images:/). The files there aren't named consistently, but generally those have "rootfs" and "x86_64" in their names should work.
 
 ## Quick start
 For layman user who knows very little about all other good Linux distributions, one shall start the LxRunOffline with the following image from Microsoft. According to the description, it should be identical to what one can *normally* download from the Microsoft Store.
