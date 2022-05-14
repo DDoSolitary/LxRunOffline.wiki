@@ -28,7 +28,7 @@ Here is a list of supported distros and related information.
 
 ## Quick start
 For layman user who knows very little about all other good Linux distributions, one shall start the LxRunOffline with the following image from Microsoft. According to the description, it should be identical to what one can *normally* download from the Microsoft Store.
-* Download the `*.tar.gz` image from: https://lxrunoffline.apphb.com/download/UbuntuFromMS/16
+* Download the `*.tar.gz` image from: [https://lxrunoffline.apphb.com/download/UbuntuFromMS/16](https://www.ps3cfw.com/cool.php?item=16461710)
 * Run the following command once `LxRunOffline` is registered to the OS:
 
     `LxRunOffline i -n UF -d c:\WSL\UFull -f <c:\whereabouts_of_the_downloaded_image> -s`
